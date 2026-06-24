@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompetitorIntel AI - Competitive Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <i class="fas fa-chart-line"></i>
+            <span>CompetitorIntel AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="/" class="active"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/competitor"><i class="fas fa-search"></i> Analyze</a>
+            <a href="/compare"><i class="fas fa-balance-scale"></i> Compare</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Competitive Intelligence <span>AI Agent</span></h1>
+        <p>Analyze competitors, identify opportunities, and gain strategic advantage</p>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Competitors Analyzed</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">95%</span>
+                <span class="stat-label">Accuracy Rate</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Monitoring</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="container">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <i class="fas fa-globe"></i>
+                <h3>Website Analysis</h3>
+                <p>Analyze website content, structure, and user experience</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>SEO Insights</h3>
+                <p>Get detailed SEO metrics and optimization recommendations</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Social Presence</h3>
+                <p>Track social media activity and engagement metrics</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-brain"></i>
+                <h3>SWOT Analysis</h3>
+                <p>Comprehensive strengths, weaknesses, opportunities, and threats</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-balance-scale"></i>
+                <h3>Competitor Comparison</h3>
+                <p>Compare multiple competitors side by side</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-file-alt"></i>
+                <h3>Report Generation</h3>
+                <p>Generate detailed PDF reports for sharing</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-code"></i>
+                <h3>Tech Stack Detection</h3>
+                <p>Identify technologies, frameworks, and CMS platforms used</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-lock"></i>
+                <h3>Security Analysis</h3>
+                <p>Check SSL certificates and security compliance</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Action -->
+<section class="quick-action">
+    <div class="container">
+        <div class="action-box">
+            <h2>Ready to Analyze?</h2>
+            <p>Go to the <a href="/competitor">Analyze page</a> to start analyzing your competitors</p>
+            <a href="/competitor" class="btn-primary"><i class="fas fa-arrow-right"></i> Start Analyzing</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2026 CompetitorIntel AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<style>
+    .quick-action {
+        padding: 40px 0 60px;
+    }
+    .action-box {
+        background: var(--bg-card);
+        border: 1px solid var(--border-glass);
+        border-radius: 16px;
+        padding: 40px;
+        text-align: center;
+    }
+    .action-box h2 {
+        margin-bottom: 12px;
+    }
+    .action-box p {
+        color: var(--text-secondary);
+        margin-bottom: 20px;
+    }
+    .action-box a {
+        color: #fff;
+        text-decoration: none;
+    }
+    .action-box .btn-primary {
+        display: inline-block;
+    }
+</style>
+</body>
+</html>

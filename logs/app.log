@@ -1,0 +1,511 @@
+2026-06-24 09:57:30,009 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 09:57:30,009 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 09:57:30,034 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 09:57:30,910 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 09:57:30,915 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 09:57:34,077 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:34] "GET / HTTP/1.1" 200 -
+2026-06-24 09:57:34,246 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:34] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 09:57:35,487 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 09:57:49,686 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:49] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 09:57:49,712 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:49] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 09:57:49,772 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 09:57:49,897 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:49] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 09:57:51,504 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:51] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 09:57:51,548 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 09:57:53,765 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:53] "GET /compare HTTP/1.1" 200 -
+2026-06-24 09:57:53,792 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:57:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 09:58:04,168 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:04] "GET / HTTP/1.1" 200 -
+2026-06-24 09:58:04,209 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 09:58:30,615 - __main__ - INFO - Analyzing competitor: Microsoft
+2026-06-24 09:58:30,616 - core.competitor_engine - INFO - Analyzing competitor: Microsoft
+2026-06-24 09:58:30,676 - __main__ - INFO - Analyzing competitor: Microsoft
+2026-06-24 09:58:30,677 - core.competitor_engine - INFO - Analyzing competitor: Microsoft
+2026-06-24 09:58:30,963 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:30] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 09:58:30,983 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:30] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 09:58:33,380 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:33] "GET /report/20260624_095830 HTTP/1.1" 200 -
+2026-06-24 09:58:33,416 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 09:58:33,456 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:58:33] "GET /api/report/20260624_095830 HTTP/1.1" 200 -
+2026-06-24 09:59:13,303 - core.report_generator - INFO - PDF report generated: reports/competitor_20260624_095830.pdf
+2026-06-24 09:59:13,355 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:59:13] "GET /api/export-pdf/20260624_095830 HTTP/1.1" 200 -
+2026-06-24 09:59:39,897 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:59:39] "GET /compare HTTP/1.1" 200 -
+2026-06-24 09:59:39,949 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 09:59:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:00:01,711 - __main__ - INFO - Comparing 2 competitors
+2026-06-24 10:00:01,711 - core.competitor_engine - INFO - Analyzing competitor: Microsoft
+2026-06-24 10:00:01,851 - core.competitor_engine - INFO - Analyzing competitor: Google
+2026-06-24 10:00:02,419 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:00:02] "POST /api/compare HTTP/1.1" 200 -
+2026-06-24 10:00:27,830 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:00:27] "GET / HTTP/1.1" 200 -
+2026-06-24 10:00:27,881 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:00:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:01:12,394 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:01:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:01:12,400 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:01:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:02:06,051 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:06] "GET / HTTP/1.1" 200 -
+2026-06-24 10:02:06,118 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:02:06,138 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:02:16,343 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:16] "GET / HTTP/1.1" 200 -
+2026-06-24 10:02:16,402 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:16] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:02:16,414 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:02:17,555 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:02:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:03:11,120 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:03:11] "GET / HTTP/1.1" 200 -
+2026-06-24 10:03:11,183 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:03:11] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:03:11,235 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:03:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:10,665 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:10] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:04:10,715 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:10,739 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:10] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:04:10,865 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:10] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:04:20,327 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:20] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:04:20,405 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:20,416 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:04:21,383 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:21] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:04:21,595 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:21] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:04:21,621 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:23,226 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:23] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:04:23,349 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:23,357 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:23] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:04:27,160 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:27] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:04:27,277 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:27,288 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:04:45,475 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:45] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:04:45,588 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:04:45,594 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:04:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:05:00,305 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:00] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:05:00,422 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:05:00,431 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:00] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:05:10,475 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:10] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:05:10,583 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:05:10,591 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:05:10] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:09:04,233 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:04] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:09:04,316 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:04] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:09:04,575 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:04] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:09:08,699 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:08] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:09:08,774 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:09:08,779 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:09:14,496 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:14] "GET / HTTP/1.1" 200 -
+2026-06-24 10:09:14,575 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:09:14,577 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:09:18,743 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:18] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:09:18,820 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:09:18,828 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:09:18,940 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:09:18] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:11:35,292 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:35] "GET / HTTP/1.1" 200 -
+2026-06-24 10:11:35,423 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:35] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:11:35,503 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:35] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:11:37,180 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:37] "GET / HTTP/1.1" 200 -
+2026-06-24 10:11:37,289 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:37] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:11:37,307 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:37] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:11:39,824 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:11:41,562 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:41] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:11:41,638 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:11:41,644 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:11:41,782 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:41] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:11:44,115 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:44] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:11:44,237 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:44] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:11:44,243 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:11:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:12:34,242 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:34] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:12:34,347 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:34] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:12:34,376 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:34] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:12:35,461 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:12:36,707 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:36] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:12:36,795 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:12:36,807 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:12:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:18:55,771 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:55] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:18:55,852 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:18:55,865 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:18:56,841 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:56] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:18:56,962 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:56] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:18:56,998 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:18:57,023 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:57] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:18:57,090 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:57] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:18:57,091 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:18:57,192 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:18:57] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:19:00,936 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:00] "GET / HTTP/1.1" 200 -
+2026-06-24 10:19:01,012 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:19:01,023 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:19:17,367 - __main__ - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:19:17,371 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:19:17,410 - __main__ - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:19:17,414 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:19:18,925 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:18] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:19:19,004 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:19] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:19:22,216 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "GET /report/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:19:22,309 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "GET /report/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:19:22,342 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:19:22,348 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:19:22,588 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:19:22,589 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:19:23,019 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:23] "GET /api/report/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:19:44,263 - core.report_generator - INFO - PDF report generated: reports/competitor_20260624_101919.pdf
+2026-06-24 10:19:44,385 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:44] "GET /api/export-pdf/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:19:44,387 - core.report_generator - INFO - PDF report generated: reports/competitor_20260624_101919.pdf
+2026-06-24 10:19:44,400 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:19:44] "GET /api/export-pdf/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:20:12,314 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:12] "GET / HTTP/1.1" 200 -
+2026-06-24 10:20:12,403 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:20:12,422 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:12] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:20:28,634 - __main__ - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:20:28,634 - core.competitor_engine - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:20:28,721 - __main__ - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:20:28,722 - core.competitor_engine - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:20:30,792 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:30] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:20:31,128 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:31] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:20:33,863 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:33] "GET /report/20260624_102031 HTTP/1.1" 200 -
+2026-06-24 10:20:33,933 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:20:33,943 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:33] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:20:34,089 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:20:34] "GET /api/report/20260624_102031 HTTP/1.1" 200 -
+2026-06-24 10:21:07,447 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:21:07,514 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:07] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:21:07,598 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:07] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:21:09,169 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:09] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:21:09,249 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:21:09,262 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:21:30,728 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:30] "GET / HTTP/1.1" 200 -
+2026-06-24 10:21:30,804 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:21:30,827 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:21:39,785 - __main__ - INFO - Analyzing competitor: E2M Solution
+2026-06-24 10:21:39,785 - core.competitor_engine - INFO - Analyzing competitor: E2M Solution
+2026-06-24 10:21:40,059 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:40] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:21:47,757 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:47] "GET /report/20260624_102140 HTTP/1.1" 200 -
+2026-06-24 10:21:47,833 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:21:47,851 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:47] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:21:48,018 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:21:48] "GET /api/report/20260624_102140 HTTP/1.1" 200 -
+2026-06-24 10:22:01,519 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:22:01,570 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:22:01,667 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:22:17,678 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:17] "GET / HTTP/1.1" 200 -
+2026-06-24 10:22:17,831 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:17] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:22:17,832 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:22:30,779 - __main__ - INFO - Analyzing competitor: Moon Technolabs
+2026-06-24 10:22:30,779 - core.competitor_engine - INFO - Analyzing competitor: Moon Technolabs
+2026-06-24 10:22:31,260 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:31] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:22:33,451 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:33] "GET /report/20260624_102231 HTTP/1.1" 200 -
+2026-06-24 10:22:33,639 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:22:33,647 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:33] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:22:33,967 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:33] "GET /api/report/20260624_102231 HTTP/1.1" 200 -
+2026-06-24 10:22:40,528 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:40] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:22:40,666 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:40] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:22:40,686 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:22:40,944 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:22:40,947 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:40] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:22:41,250 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:22:41] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:24:09,046 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:24:09] "GET / HTTP/1.1" 200 -
+2026-06-24 10:24:09,194 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:24:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:24:09,196 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:24:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:09,658 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:09] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:28:09,719 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:09,743 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:09,909 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:09] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:28:13,585 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:13] "GET /report/20260624_102231 HTTP/1.1" 200 -
+2026-06-24 10:28:13,655 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:13,657 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:13,785 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:13] "GET /api/report/20260624_102231 HTTP/1.1" 200 -
+2026-06-24 10:28:16,710 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:16,747 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:16,853 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:18,154 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:18] "GET /report/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:28:18,260 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:18,269 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:18,388 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:18] "GET /api/report/20260624_101919 HTTP/1.1" 200 -
+2026-06-24 10:28:51,899 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:51] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:28:51,992 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:52,001 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:55,394 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:55] "GET / HTTP/1.1" 200 -
+2026-06-24 10:28:55,485 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:55,499 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:28:57,338 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:57] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:28:57,474 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:28:57,482 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:28:57] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:31:02,721 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 10:31:04,019 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:31:07,908 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 10:31:07,912 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 10:31:29,824 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\competitor_engine.py', reloading
+2026-06-24 10:31:30,094 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:31:31,601 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 10:31:31,604 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 10:32:48,153 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:48] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:32:48,343 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:48] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:32:48,464 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:48] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:32:50,527 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:50] "GET / HTTP/1.1" 200 -
+2026-06-24 10:32:50,621 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:32:50,645 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:50] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:32:56,507 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:56] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:32:56,610 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:32:56,618 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:32:58,689 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:58] "GET / HTTP/1.1" 200 -
+2026-06-24 10:32:58,715 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:58] "GET / HTTP/1.1" 200 -
+2026-06-24 10:32:58,848 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:58] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:32:58,855 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:32:59,028 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:32:59,057 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:32:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:33:25,269 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:25] "GET / HTTP/1.1" 200 -
+2026-06-24 10:33:25,372 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:25] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:33:25,396 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:33:27,324 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:33:28,682 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:33:28,785 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:33:28,843 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:33:28,847 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:33:28,980 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:33:28,983 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:33:29,225 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:29] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:33:41,622 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:41] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:33:41,741 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:41] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:33:41,761 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:33:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:34:09,764 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:34:09] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:34:09,869 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:34:09] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 10:34:09,912 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:34:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:34:11,022 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:34:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:34:26,286 - __main__ - INFO - Analyzing competitor: Microsoft
+2026-06-24 10:34:26,287 - core.competitor_engine - INFO - Analyzing competitor: Microsoft
+2026-06-24 10:34:29,304 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:34:29] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:36:43,491 - __main__ - INFO - Analyzing competitor: Google
+2026-06-24 10:36:43,491 - core.competitor_engine - INFO - Analyzing competitor: Google
+2026-06-24 10:36:47,027 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:36:47] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:37:15,668 - __main__ - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:37:15,669 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:37:34,568 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:37:34] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:38:55,985 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:38:55] "GET /report/20260624_103734 HTTP/1.1" 200 -
+2026-06-24 10:38:56,054 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:38:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:38:56,071 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:38:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:38:56,372 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:38:56] "GET /api/report/20260624_103734 HTTP/1.1" 200 -
+2026-06-24 10:39:02,992 - core.report_generator - INFO - PDF report generated: reports/competitor_20260624_103734.pdf
+2026-06-24 10:39:03,076 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:03] "GET /api/export-pdf/20260624_103734 HTTP/1.1" 200 -
+2026-06-24 10:39:27,155 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:27] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:39:27,218 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:39:27,234 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:39:33,797 - __main__ - INFO - Analyzing competitor: Amazon
+2026-06-24 10:39:33,798 - core.competitor_engine - INFO - Analyzing competitor: Amazon
+2026-06-24 10:39:34,600 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:34] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:39:45,414 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:45] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:39:45,485 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:39:45,505 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:39:53,339 - __main__ - INFO - Analyzing competitor: Amazon
+2026-06-24 10:39:53,339 - core.competitor_engine - INFO - Analyzing competitor: Amazon
+2026-06-24 10:39:53,589 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:39:53] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:40:01,265 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:01] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:40:01,355 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:40:01,479 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:01] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:40:15,847 - __main__ - INFO - Analyzing competitor: Star Bucks
+2026-06-24 10:40:15,847 - core.competitor_engine - INFO - Analyzing competitor: Star Bucks
+2026-06-24 10:40:21,161 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:21] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:40:21,237 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:40:21,253 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:21] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:40:26,865 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:26] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:40:28,326 - __main__ - INFO - Analyzing competitor: StarBucks
+2026-06-24 10:40:28,328 - core.competitor_engine - INFO - Analyzing competitor: StarBucks
+2026-06-24 10:40:37,827 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:40:37] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:45:03,408 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 10:45:05,170 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:45:07,525 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 10:45:07,528 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 10:48:05,608 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 10:48:06,014 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:48:08,222 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 10:48:08,225 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 10:48:52,515 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\competitor_engine.py', reloading
+2026-06-24 10:48:52,798 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:51:50,757 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 10:51:50,763 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 10:51:50,784 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 10:51:52,064 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 10:51:52,067 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 10:51:55,726 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:55] "GET / HTTP/1.1" 200 -
+2026-06-24 10:51:55,850 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:51:56,025 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:51:57,436 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 10:51:59,540 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:59] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:51:59,602 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:51:59,614 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:51:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:52:22,141 - __main__ - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:52:22,142 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:52:24,543 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:52:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:53:16,179 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:53:16] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:53:16,252 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:53:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:53:16,262 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:53:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:53:26,558 - __main__ - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:53:26,559 - core.competitor_engine - INFO - Analyzing competitor: Narola Infotech
+2026-06-24 10:53:28,507 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:53:28] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:53:52,445 - __main__ - INFO - Analyzing competitor: Moon Technolabs
+2026-06-24 10:53:52,448 - core.competitor_engine - INFO - Analyzing competitor: Moon Technolabs
+2026-06-24 10:53:53,391 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:53:53] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 10:55:27,153 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:55:27] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:55:27,217 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:55:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:55:27,230 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:55:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:56:08,527 - __main__ - INFO - Comparing 2 competitors
+2026-06-24 10:56:08,527 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 10:56:10,720 - core.competitor_engine - INFO - Analyzing competitor: Moon Technolabs
+2026-06-24 10:56:11,595 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:56:11] "POST /api/compare HTTP/1.1" 200 -
+2026-06-24 10:57:15,084 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:15] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:57:15,138 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:15] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:57:15,169 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:57:17,274 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:17] "GET / HTTP/1.1" 200 -
+2026-06-24 10:57:17,359 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:57:17,383 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:17] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:57:19,905 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:19] "GET /dashboard HTTP/1.1" 200 -
+2026-06-24 10:57:19,997 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:57:20,018 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:57:20,395 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:20] "GET /api/reports HTTP/1.1" 200 -
+2026-06-24 10:57:22,052 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:22] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 10:57:22,152 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 10:57:22,158 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:57:24,049 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:24] "GET /compare HTTP/1.1" 200 -
+2026-06-24 10:57:24,185 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:24] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 10:57:24,197 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 10:57:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:00:34,303 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:00:34,824 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:00:36,303 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:00:36,308 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:00:45,055 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:45] "GET /compare HTTP/1.1" 200 -
+2026-06-24 11:00:45,128 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:00:45,206 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:45] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:00:46,290 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:00:46,766 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:46] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:00:46,913 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:00:46,920 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:00:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:00:59,416 - __main__ - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:00:59,419 - core.competitor_engine - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:01:00,109 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:01:00] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:05:54,229 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:05:54,484 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:05:56,159 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:05:56,162 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:06:09,712 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\pip\\_vendor\\urllib3\\contrib\\emscripten\\response.py', reloading
+2026-06-24 11:06:09,839 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:06:10,685 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:06:10,688 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:06:14,418 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:06:14] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:06:14,507 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:06:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:06:14,584 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:06:14] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:06:15,610 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:06:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:06:32,121 - __main__ - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:06:32,121 - core.competitor_engine - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:06:32,842 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:06:32] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:07:36,521 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:07:36] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:07:36,586 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:07:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:07:36,617 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:07:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:07:43,321 - __main__ - INFO - Analyzing competitor: E2M
+2026-06-24 11:07:43,323 - core.competitor_engine - INFO - Analyzing competitor: E2M
+2026-06-24 11:07:43,727 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:07:43] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:08:07,909 - __main__ - INFO - Analyzing competitor: StarBucks
+2026-06-24 11:08:07,917 - core.competitor_engine - INFO - Analyzing competitor: StarBucks
+2026-06-24 11:08:10,768 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:08:10] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:11:19,415 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:11:20,004 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:11:21,794 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:11:21,797 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:11:52,146 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:11:52] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:11:52,213 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:11:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:11:52,283 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:11:52] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:11:53,364 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:11:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:12:01,351 - __main__ - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:12:01,352 - core.competitor_engine - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:12:01,978 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:12:02,395 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:12:02] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:13:05,214 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\nltk\\compat.py', reloading
+2026-06-24 11:13:05,488 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:13:08,952 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:13:08,956 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:13:09,134 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\regex\\__init__.py', reloading
+2026-06-24 11:13:09,307 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:13:10,861 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:13:10,864 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:13:30,805 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:13:30] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:13:30,973 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:13:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:13:31,058 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:13:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:13:42,425 - __main__ - INFO - Analyzing competitor: E2M Solution
+2026-06-24 11:13:42,425 - core.competitor_engine - INFO - Analyzing competitor: E2M Solution
+2026-06-24 11:13:42,815 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:13:42,909 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:13:42] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:16:18,563 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:16:18,801 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:16:21,048 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:16:21,056 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:16:23,325 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:23] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:16:23,471 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:23] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:16:23,521 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:23] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:16:24,593 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:16:31,878 - __main__ - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:16:31,879 - core.competitor_engine - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:16:32,933 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:16:33,370 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:33] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:16:46,574 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:16:46,856 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:16:48,101 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:16:48,104 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:16:55,026 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:55] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:16:55,136 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:55] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:16:55,316 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:16:56,283 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:16:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:17:08,423 - __main__ - INFO - Analyzing competitor: Codesdot solution
+2026-06-24 11:17:08,423 - core.competitor_engine - INFO - Analyzing competitor: Codesdot solution
+2026-06-24 11:17:09,096 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:17:09,509 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:17:09] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:17:38,176 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:17:38,330 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:17:39,491 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:17:39,493 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:17:45,396 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:17:45] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:17:45,487 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:17:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:17:45,494 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:17:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:17:59,190 - __main__ - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 11:17:59,191 - core.competitor_engine - INFO - Analyzing competitor: Codesdot Solution
+2026-06-24 11:17:59,778 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:18:00,197 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:18:00] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:18:08,251 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:18:08] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:18:08,335 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:18:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:18:08,345 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:18:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:18:14,025 - __main__ - INFO - Analyzing competitor: E2m
+2026-06-24 11:18:14,026 - core.competitor_engine - INFO - Analyzing competitor: E2m
+2026-06-24 11:18:14,369 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:18:14,461 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:18:14] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:19:53,170 - werkzeug - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\CompetitorIntelAI\\core\\website_analyzer.py', reloading
+2026-06-24 11:19:53,358 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:19:54,467 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:19:54,471 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:20:00,771 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 11:20:00,772 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 11:20:00,783 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-06-24 11:20:01,640 - werkzeug - WARNING -  * Debugger is active!
+2026-06-24 11:20:01,643 - werkzeug - INFO -  * Debugger PIN: 111-855-422
+2026-06-24 11:20:04,077 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:04] "GET / HTTP/1.1" 200 -
+2026-06-24 11:20:04,199 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:04] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-06-24 11:20:05,191 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 11:20:07,283 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:07] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:20:07,319 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:20:15,758 - __main__ - INFO - Analyzing competitor: E2m
+2026-06-24 11:20:15,759 - core.competitor_engine - INFO - Analyzing competitor: E2m
+2026-06-24 11:20:16,093 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:20:16,185 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:16] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:20:28,421 - __main__ - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:20:28,421 - core.competitor_engine - INFO - Analyzing competitor: Codesdot
+2026-06-24 11:20:29,033 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:20:29,431 - werkzeug - INFO - 192.168.29.51 - - [24/Jun/2026 11:20:29] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:20:47,412 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:47] "GET / HTTP/1.1" 200 -
+2026-06-24 11:20:47,471 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:20:47,549 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:47] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:20:49,552 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:49] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:20:49,633 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:49] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:20:49,643 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:20:49] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:21:05,862 - __main__ - INFO - Analyzing competitor: Microsoft
+2026-06-24 11:21:05,863 - core.competitor_engine - INFO - Analyzing competitor: Microsoft
+2026-06-24 11:21:06,264 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:21:06,321 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:21:06] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:21:42,503 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:21:42] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:21:42,691 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:21:42] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:21:42,695 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:21:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:21:48,728 - __main__ - INFO - Analyzing competitor: Amazon
+2026-06-24 11:21:48,729 - core.competitor_engine - INFO - Analyzing competitor: Amazon
+2026-06-24 11:21:48,807 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:21:48] "POST /api/analyze HTTP/1.1" 200 -
+2026-06-24 11:22:23,695 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:22:23] "GET /competitor HTTP/1.1" 200 -
+2026-06-24 11:22:23,784 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:22:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-06-24 11:22:23,795 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:22:23] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-24 11:22:36,008 - __main__ - INFO - Analyzing competitor: McDonald
+2026-06-24 11:22:36,009 - core.competitor_engine - INFO - Analyzing competitor: McDonald
+2026-06-24 11:22:37,160 - core.competitor_engine - WARNING - Social detection error: 'WebsiteAnalyzer' object has no attribute '_get_social_links_improved'
+2026-06-24 11:22:37,627 - werkzeug - INFO - 127.0.0.1 - - [24/Jun/2026 11:22:37] "POST /api/analyze HTTP/1.1" 200 -

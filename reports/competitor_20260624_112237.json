@@ -1,0 +1,155 @@
+{
+  "url": "https://mcdindia.com/",
+  "name": "McDonald",
+  "timestamp": "2026-06-24T11:22:36.411377",
+  "website": {
+    "url": "https://mcdindia.com/",
+    "title": "McDonald's\u00ae India - Delivering Happiness to Your Doorstep",
+    "description": "The official website of McDonald\u2019s\u00ae India (North & East). The best burgers and fries. Order McDelivery\u00ae or locate the nearest restaurant for a dose of happiness.",
+    "keywords": [],
+    "headings": {
+      "h1": 20,
+      "h2": 85,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 22,
+      "with_alt": 18,
+      "without_alt": 4
+    },
+    "links": {
+      "internal": 28,
+      "external": 277,
+      "broken": 0
+    },
+    "social_links": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/mcdonaldsinindia/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/McDonaldsinIndia/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/user/McDonaldsinIndia"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/mcdonalds-india-north-and-east"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/home"
+      }
+    ],
+    "technologies": [
+      "Cloudflare",
+      "PHP",
+      "WPBakery",
+      "WordPress",
+      "jQuery"
+    ],
+    "mobile_friendly": true,
+    "loading_time": "slow",
+    "content_length": 641325,
+    "word_count": 8337,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "McDonald's\u00ae India - Delivering Happiness to Your Doorstep",
+    "meta_description": "The official website of McDonald\u2019s\u00ae India (North & East). The best burgers and fries. Order McDelivery\u00ae or locate the nearest restaurant for a dose of happiness.",
+    "headings": {
+      "h1": 20,
+      "h2": 85,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 18,
+    "images_without_alt": 4,
+    "internal_links": 28,
+    "external_links": 277,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "instagram",
+      "linkedin",
+      "youtube",
+      "twitter"
+    ],
+    "total_followers": 500,
+    "engagement_score": 90,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/McDonaldsinIndia/"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/home"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/mcdonalds-india-north-and-east"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/mcdonaldsinindia/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/user/McDonaldsinIndia"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Secure HTTPS connection",
+      "Active on 5 social platforms",
+      "Uses 5 modern technologies",
+      "Good image optimization"
+    ],
+    "weaknesses": [
+      "Limited keyword optimization"
+    ],
+    "opportunities": [
+      "Implement keyword strategy"
+    ],
+    "threats": []
+  },
+  "overall_score": 100,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    }
+  ],
+  "technologies": [
+    "Cloudflare",
+    "PHP",
+    "WPBakery",
+    "WordPress",
+    "jQuery"
+  ],
+  "has_ssl": true,
+  "social_platforms": [
+    "facebook",
+    "instagram",
+    "linkedin",
+    "youtube",
+    "twitter"
+  ],
+  "social_engagement": 90
+}

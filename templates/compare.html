@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Competitors - CompetitorIntel AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-chart-line"></i><span>CompetitorIntel AI</span></div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/competitor"><i class="fas fa-search"></i> Analyze</a>
+            <a href="/compare" class="active"><i class="fas fa-balance-scale"></i> Compare</a>
+        </div>
+    </div>
+</nav>
+
+<section class="compare-page">
+    <div class="container">
+        <h1>Compare Competitors</h1>
+        <p class="subtitle">Add up to 4 competitors to compare side by side</p>
+
+        <div id="competitorInputs">
+            <div class="compare-input">
+                <input type="text" class="comp-name" placeholder="Name (e.g., Microsoft)" style="flex: 1;">
+                <input type="url" class="comp-url" placeholder="URL (e.g., https://microsoft.com)" style="flex: 2;">
+                <button onclick="removeCompetitor(this)" class="btn-small btn-danger">×</button>
+            </div>
+            <div class="compare-input">
+                <input type="text" class="comp-name" placeholder="Name (e.g., Google)" style="flex: 1;">
+                <input type="url" class="comp-url" placeholder="URL (e.g., https://google.com)" style="flex: 2;">
+                <button onclick="removeCompetitor(this)" class="btn-small btn-danger">×</button>
+            </div>
+        </div>
+
+        <button onclick="addCompetitor()" class="btn-secondary" style="margin: 10px 0;">
+            <i class="fas fa-plus"></i> Add Competitor
+        </button>
+
+        <button onclick="compareCompetitors()" class="btn-primary">
+            <i class="fas fa-balance-scale"></i> Compare
+        </button>
+
+        <div id="compareStatus" class="status"></div>
+        <div id="compareResults" style="display: none;"></div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 CompetitorIntel AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    let competitorCount = 2;
+
+    function addCompetitor() {
+        if (competitorCount >= 4) {
+            alert('Maximum 4 competitors allowed');
+            return;
+        }
+        competitorCount++;
+
+        const container = document.getElementById('competitorInputs');
+        const div = document.createElement('div');
+        div.className = 'compare-input';
+        div.innerHTML = `
+                <input type="text" class="comp-name" placeholder="Name" style="flex: 1;">
+                <input type="url" class="comp-url" placeholder="URL" style="flex: 2;">
+                <button onclick="removeCompetitor(this)" class="btn-small btn-danger">×</button>
+            `;
+        container.appendChild(div);
+    }
+
+    function removeCompetitor(btn) {
+        const inputs = document.querySelectorAll('.compare-input');
+        if (inputs.length <= 2) {
+            alert('Minimum 2 competitors required');
+            return;
+        }
+        btn.parentElement.remove();
+        competitorCount--;
+    }
+
+    async function compareCompetitors() {
+        const nameInputs = document.querySelectorAll('.comp-name');
+        const urlInputs = document.querySelectorAll('.comp-url');
+
+        const competitors = [];
+        for (let i = 0; i < nameInputs.length; i++) {
+            const name = nameInputs[i].value.trim();
+            const url = urlInputs[i].value.trim();
+            if (url) {
+                competitors.push({ name: name || `Competitor ${i+1}`, url: url });
+            }
+        }
+
+        if (competitors.length < 2) {
+            alert('Please enter at least 2 competitors with URLs');
+            return;
+        }
+
+        const statusDiv = document.getElementById('compareStatus');
+        statusDiv.innerHTML = '<div class="loading"><i class="fas fa-spinner fa-spin"></i> Comparing...</div>';
+        statusDiv.className = 'status active';
+        document.getElementById('compareResults').style.display = 'none';
+
+        try {
+            const response = await fetch('/api/compare', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ competitors: competitors })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                statusDiv.innerHTML = `<div class="error">${data.error}</div>`;
+                return;
+            }
+
+            const results = data.results;
+            const summary = results.summary || {};
+
+            let html = `
+                    <div class="comparison-summary">
+                        <h2>Comparison Results</h2>
+                        <div class="summary-stats">
+                            <div class="summary-item">
+                                <span class="summary-label">Competitors</span>
+                                <span class="summary-value">${summary.total_competitors || 0}</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Average Score</span>
+                                <span class="summary-value">${Math.round(summary.average_score || 0)}%</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Top Performer</span>
+                                <span class="summary-value" style="color: #27ae60;">${summary.top_performer || '-'}</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Weakest</span>
+                                <span class="summary-value" style="color: #e74c3c;">${summary.weakest || '-'}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+            // Comparison table
+            html += `
+                    <div class="comparison-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Competitor</th>
+                                    <th>Score</th>
+                                    <th>Strengths</th>
+                                    <th>Weaknesses</th>
+                                    <th>Social Platforms</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${results.competitors.map(comp => {
+                const score = comp.overall_score || 0;
+                const color = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+                const swot = comp.swot || {};
+                const social = comp.social || {};
+                return `
+                                        <tr>
+                                            <td><strong>${comp.name}</strong></td>
+                                            <td><span style="color: ${color}; font-weight: 700;">${score}%</span></td>
+                                            <td>${swot.strengths ? swot.strengths.length : 0}</td>
+                                            <td>${swot.weaknesses ? swot.weaknesses.length : 0}</td>
+                                            <td>${social.platforms ? social.platforms.length : 0}</td>
+                                        </tr>
+                                    `;
+            }).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+
+            document.getElementById('compareResults').innerHTML = html;
+            document.getElementById('compareResults').style.display = 'block';
+            statusDiv.innerHTML = `<div class="success">✅ Comparison complete!</div>`;
+
+        } catch (error) {
+            statusDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+        }
+    }
+</script>
+</body>
+</html>

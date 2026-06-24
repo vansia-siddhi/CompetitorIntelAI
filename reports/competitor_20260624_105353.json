@@ -1,0 +1,169 @@
+{
+  "url": "https://www.moontechnolabs.com/",
+  "name": "Moon Technolabs",
+  "timestamp": "2026-06-24T10:53:52.622018",
+  "website": {
+    "url": "https://www.moontechnolabs.com/",
+    "title": "AI-powered Software Development Solutions | Moon Technolabs",
+    "description": "Moon Technolabs offers AI-led digital solutions & software development services. Get enterprise AI consulting and solutions for unparalleled business growth.",
+    "keywords": [],
+    "headings": {
+      "h1": 1,
+      "h2": 3,
+      "h3": 9,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 233,
+      "with_alt": 231,
+      "without_alt": 2
+    },
+    "links": {
+      "internal": 226,
+      "external": 15,
+      "broken": 0
+    },
+    "social_links": [
+      {
+        "platform": "twitter",
+        "url": "/services/next-js-development/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/moontechnolabs/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/moontechnolabs/"
+      },
+      {
+        "platform": "pinterest",
+        "url": "https://www.pinterest.com/moontechnolabs/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/moon-technolabs-pvt-ltd"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@moontechnolabs"
+      }
+    ],
+    "technologies": [
+      "Angular",
+      "Bootstrap",
+      "Google Tag Manager",
+      "Next.js",
+      "React",
+      "Vue.js",
+      "jQuery"
+    ],
+    "mobile_friendly": true,
+    "loading_time": "medium",
+    "content_length": 201092,
+    "word_count": 1197,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "AI-powered Software Development Solutions | Moon Technolabs",
+    "meta_description": "Moon Technolabs offers AI-led digital solutions & software development services. Get enterprise AI consulting and solutions for unparalleled business growth.",
+    "headings": {
+      "h1": 1,
+      "h2": 3,
+      "h3": 9,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 231,
+    "images_without_alt": 2,
+    "internal_links": 226,
+    "external_links": 15,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [
+      "twitter",
+      "facebook",
+      "instagram",
+      "pinterest",
+      "linkedin",
+      "youtube"
+    ],
+    "total_followers": 600,
+    "engagement_score": 90,
+    "social_links": [
+      {
+        "platform": "twitter",
+        "url": "/services/next-js-development/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/moontechnolabs/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/moontechnolabs/"
+      },
+      {
+        "platform": "pinterest",
+        "url": "https://www.pinterest.com/moontechnolabs/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/moon-technolabs-pvt-ltd"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@moontechnolabs"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Secure HTTPS connection",
+      "Active on 6 social platforms",
+      "Uses 7 modern technologies",
+      "Good image optimization"
+    ],
+    "weaknesses": [
+      "Limited keyword optimization"
+    ],
+    "opportunities": [
+      "Implement keyword strategy"
+    ],
+    "threats": []
+  },
+  "overall_score": 100,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    }
+  ],
+  "technologies": [
+    "Angular",
+    "Bootstrap",
+    "Google Tag Manager",
+    "Next.js",
+    "React",
+    "Vue.js",
+    "jQuery"
+  ],
+  "has_ssl": true,
+  "social_platforms": [
+    "twitter",
+    "facebook",
+    "instagram",
+    "pinterest",
+    "linkedin",
+    "youtube"
+  ],
+  "social_engagement": 90
+}

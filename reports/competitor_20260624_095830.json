@@ -1,0 +1,72 @@
+{
+  "url": "https://www.microsoft.com/en-in",
+  "name": "Microsoft",
+  "timestamp": "2026-06-24T09:58:30.902491",
+  "website": {
+    "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+    "description": "",
+    "keywords": [],
+    "content_type": "",
+    "mobile_friendly": false,
+    "loading_speed": "unknown",
+    "social_links": [],
+    "technologies": [],
+    "pages": []
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+    "meta_description": "",
+    "headings": {
+      "h1": 0,
+      "h2": 1,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 0,
+    "images_without_alt": 2,
+    "internal_links": 75,
+    "external_links": 36,
+    "broken_links": 0,
+    "keywords_density": {}
+  },
+  "social": {
+    "platforms": [],
+    "total_followers": 0,
+    "engagement_score": 0,
+    "social_links": []
+  },
+  "swot": {
+    "strengths": [],
+    "weaknesses": [],
+    "opportunities": [
+      "Untapped social media presence"
+    ],
+    "threats": []
+  },
+  "overall_score": 20,
+  "recommendations": [
+    {
+      "category": "Website",
+      "priority": "high",
+      "message": "Implement responsive design for mobile users"
+    },
+    {
+      "category": "Website",
+      "priority": "medium",
+      "message": "Add social media links to your website"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta description for better search visibility"
+    },
+    {
+      "category": "Social",
+      "priority": "medium",
+      "message": "Expand social media presence to more platforms"
+    }
+  ]
+}

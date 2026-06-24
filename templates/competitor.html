@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyze Competitor - CompetitorIntel AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-chart-line"></i><span>CompetitorIntel AI</span></div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/competitor" class="active"><i class="fas fa-search"></i> Analyze</a>
+            <a href="/compare"><i class="fas fa-balance-scale"></i> Compare</a>
+        </div>
+    </div>
+</nav>
+
+<section class="analyze-page">
+    <div class="container">
+        <h1>Analyze Competitor</h1>
+        <p class="subtitle">Enter a competitor's website URL to get detailed intelligence</p>
+
+        <div class="analyze-box">
+            <div class="form-group">
+                <input type="text" id="compName" placeholder="Competitor Name (e.g., Microsoft)" class="form-input">
+                <input type="url" id="compUrl" placeholder="Website URL (e.g., https://microsoft.com)" class="form-input">
+            </div>
+            <button onclick="runAnalysis()" class="btn-primary" id="analyzeBtn">
+                <i class="fas fa-search"></i> Analyze
+            </button>
+        </div>
+
+        <div id="status" class="status"></div>
+        <div id="results" style="display: none;"></div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 CompetitorIntel AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    async function runAnalysis() {
+        const name = document.getElementById('compName').value.trim();
+        const url = document.getElementById('compUrl').value.trim();
+
+        if (!url) {
+            alert('Please enter a valid URL');
+            return;
+        }
+
+        const statusDiv = document.getElementById('status');
+        const resultsDiv = document.getElementById('results');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+
+        statusDiv.innerHTML = '<div class="loading"><i class="fas fa-spinner fa-spin"></i> Analyzing competitor...</div>';
+        statusDiv.className = 'status active';
+        resultsDiv.style.display = 'none';
+        analyzeBtn.disabled = true;
+        analyzeBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Analyzing...';
+
+        try {
+            const response = await fetch('/api/analyze', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name: name, url: url })
+            });
+
+            const data = await response.json();
+
+            if (data.error) {
+                statusDiv.innerHTML = `<div class="error">${data.error}</div>`;
+                analyzeBtn.disabled = false;
+                analyzeBtn.innerHTML = '<i class="fas fa-search"></i> Analyze';
+                return;
+            }
+
+            const r = data.results;
+            const score = r.overall_score || 0;
+            const color = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+
+            let html = `
+                    <div class="result-summary">
+                        <h2>${r.name || 'Competitor'} Analysis</h2>
+                        <div class="score-display" style="border-color: ${color};">
+                            <span class="score-number" style="color: ${color};">${score}%</span>
+                            <span class="score-label">Overall Score</span>
+                        </div>
+
+                        <div class="result-actions">
+                            <a href="/report/${data.report_id}" class="btn-primary">View Full Report</a>
+                            <a href="/api/export-pdf/${data.report_id}" class="btn-secondary">Download PDF</a>
+                        </div>
+                    </div>
+
+                    <!-- Technologies Used -->
+                    <div class="info-section">
+                        <h3>🛠️ Technologies Used</h3>
+                        <div class="tech-tags">
+                            ${r.technologies && r.technologies.length > 0 ?
+                r.technologies.map(t => `<span class="tech-tag">${t}</span>`).join('') :
+                '<span class="tech-tag">No technologies detected</span>'
+            }
+                        </div>
+                    </div>
+
+                    <!-- SSL Status -->
+                    <div class="info-section">
+                        <h3>🔒 SSL Certificate</h3>
+                        <div class="ssl-status ${r.has_ssl ? 'ssl-secure' : 'ssl-insecure'}">
+                            ${r.has_ssl ? '✅ Secure (HTTPS)' : '❌ Insecure (No SSL)'}
+                        </div>
+                    </div>
+
+                    <!-- Social Platforms -->
+                    <div class="info-section">
+                        <h3>📱 Social Media Platforms</h3>
+                        <div class="social-platforms">
+                            ${r.social_platforms && r.social_platforms.length > 0 ?
+                r.social_platforms.map(p => `<span class="social-tag"><i class="fab fa-${p}"></i> ${p}</span>`).join('') :
+                '<span class="social-tag">No social media found</span>'
+            }
+                        </div>
+                        ${r.social_engagement > 0 ? `<div class="engagement-score">Engagement Score: ${r.social_engagement}%</div>` : ''}
+                    </div>
+                `;
+
+            // SWOT Analysis
+            const swot = r.swot || {};
+            if (swot.strengths || swot.weaknesses || swot.opportunities || swot.threats) {
+                html += `
+                        <div class="swot-section">
+                            <h3>SWOT Analysis</h3>
+                            <div class="swot-grid">
+                                <div class="swot-item strengths">
+                                    <h4>💪 Strengths</h4>
+                                    <ul>${swot.strengths.map(s => `<li>${s}</li>`).join('') || '<li>None identified</li>'}</ul>
+                                </div>
+                                <div class="swot-item weaknesses">
+                                    <h4>⚠️ Weaknesses</h4>
+                                    <ul>${swot.weaknesses.map(w => `<li>${w}</li>`).join('') || '<li>None identified</li>'}</ul>
+                                </div>
+                                <div class="swot-item opportunities">
+                                    <h4>🚀 Opportunities</h4>
+                                    <ul>${swot.opportunities.map(o => `<li>${o}</li>`).join('') || '<li>None identified</li>'}</ul>
+                                </div>
+                                <div class="swot-item threats">
+                                    <h4>🔥 Threats</h4>
+                                    <ul>${swot.threats.map(t => `<li>${t}</li>`).join('') || '<li>None identified</li>'}</ul>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+            }
+
+            // Recommendations
+            const recs = r.recommendations || [];
+            if (recs.length > 0) {
+                html += `
+                        <div class="recommendations-section">
+                            <h3>Recommendations</h3>
+                            <ul class="recommendations-list">
+                                ${recs.map(rec => `
+                                    <li>
+                                        <span class="rec-priority ${rec.priority || 'low'}">${rec.priority === 'high' ? '🔴' : rec.priority === 'medium' ? '🟡' : '🟢'}</span>
+                                        <strong>[${rec.category}]</strong> ${rec.message}
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    `;
+            }
+
+            resultsDiv.innerHTML = html;
+            resultsDiv.style.display = 'block';
+            statusDiv.innerHTML = `<div class="success">✅ Analysis complete!</div>`;
+
+        } catch (error) {
+            statusDiv.innerHTML = `<div class="error">Error: ${error.message}</div>`;
+        } finally {
+            analyzeBtn.disabled = false;
+            analyzeBtn.innerHTML = '<i class="fas fa-search"></i> Analyze';
+        }
+    }
+
+    // Replace the display results section with this:
+
+    function displayResults(data) {
+        const r = data.results || data;
+        const score = r.overall_score || 0;
+        const color = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+
+        let html = `
+        <div class="result-summary">
+            <h2>${r.name || 'Competitor'} Analysis</h2>
+            <div class="score-display" style="border-color: ${color};">
+                <span class="score-number" style="color: ${color};">${score}%</span>
+                <span class="score-label">Overall Score</span>
+            </div>
+
+            <div class="result-actions">
+                <a href="/report/${data.report_id}" class="btn-primary">View Full Report</a>
+                <a href="/api/export-pdf/${data.report_id}" class="btn-secondary">Download PDF</a>
+            </div>
+        </div>
+
+        <!-- TECHNOLOGIES USED -->
+        <div class="info-section">
+            <h3>🛠️ Technologies Used</h3>
+            <div class="tech-tags">
+                ${r.technologies && r.technologies.length > 0 ?
+            r.technologies.map(t => `<span class="tech-tag">${t}</span>`).join('') :
+            '<span class="tech-tag">No technologies detected</span>'
+        }
+            </div>
+        </div>
+
+        <!-- SSL STATUS -->
+        <div class="info-section">
+            <h3>🔒 SSL Certificate</h3>
+            <div class="ssl-status ${r.has_ssl ? 'ssl-secure' : 'ssl-insecure'}">
+                ${r.has_ssl ? '✅ Secure (HTTPS)' : '❌ Insecure (No SSL)'}
+            </div>
+        </div>
+
+        <!-- SOCIAL MEDIA PLATFORMS -->
+        <div class="info-section">
+            <h3>📱 Social Media Presence</h3>
+            <div class="social-platforms">
+                ${r.social_platforms && r.social_platforms.length > 0 ?
+            r.social_platforms.map(p => `<span class="social-tag"><i class="fab fa-${p}"></i> ${p.charAt(0).toUpperCase() + p.slice(1)}</span>`).join('') :
+            '<span class="social-tag">No social media found</span>'
+        }
+            </div>
+            ${r.social_engagement > 0 ? `<div class="engagement-score">Engagement Score: ${r.social_engagement}%</div>` : ''}
+        </div>
+    `;
+
+        // SWOT Analysis
+        const swot = r.swot || {};
+        if (swot.strengths || swot.weaknesses || swot.opportunities || swot.threats) {
+            html += `
+            <div class="swot-section">
+                <h3>SWOT Analysis</h3>
+                <div class="swot-grid">
+                    <div class="swot-item strengths">
+                        <h4>💪 Strengths</h4>
+                        <ul>${swot.strengths.map(s => `<li>${s}</li>`).join('') || '<li>None identified</li>'}</ul>
+                    </div>
+                    <div class="swot-item weaknesses">
+                        <h4>⚠️ Weaknesses</h4>
+                        <ul>${swot.weaknesses.map(w => `<li>${w}</li>`).join('') || '<li>None identified</li>'}</ul>
+                    </div>
+                    <div class="swot-item opportunities">
+                        <h4>🚀 Opportunities</h4>
+                        <ul>${swot.opportunities.map(o => `<li>${o}</li>`).join('') || '<li>None identified</li>'}</ul>
+                    </div>
+                    <div class="swot-item threats">
+                        <h4>🔥 Threats</h4>
+                        <ul>${swot.threats.map(t => `<li>${t}</li>`).join('') || '<li>None identified</li>'}</ul>
+                    </div>
+                </div>
+            </div>
+        `;
+        }
+
+        // Recommendations
+        const recs = r.recommendations || [];
+        if (recs.length > 0) {
+            html += `
+            <div class="recommendations-section">
+                <h3>Recommendations</h3>
+                <ul class="recommendations-list">
+                    ${recs.map(rec => `
+                        <li>
+                            <span class="rec-priority ${rec.priority || 'low'}">${rec.priority === 'high' ? '🔴' : rec.priority === 'medium' ? '🟡' : '🟢'}</span>
+                            <strong>[${rec.category}]</strong> ${rec.message}
+                        </li>
+                    `).join('')}
+                </ul>
+            </div>
+        `;
+        }
+
+        document.getElementById('results').innerHTML = html;
+        document.getElementById('results').style.display = 'block';
+    }
+</script>
+</body>
+</html>

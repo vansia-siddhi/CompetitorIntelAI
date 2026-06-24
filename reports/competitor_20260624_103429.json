@@ -1,0 +1,117 @@
+{
+  "url": "https://microsoft.com",
+  "name": "Microsoft",
+  "timestamp": "2026-06-24T10:34:26.707008",
+  "website": {
+    "url": "https://microsoft.com",
+    "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+    "description": "",
+    "keywords": [],
+    "headings": {
+      "h1": 0,
+      "h2": 1,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 2,
+      "with_alt": 0,
+      "without_alt": 2
+    },
+    "links": {
+      "internal": 103,
+      "external": 8,
+      "broken": 2
+    },
+    "social_links": [],
+    "technologies": [
+      "PrestaShop"
+    ],
+    "mobile_friendly": false,
+    "loading_time": "medium",
+    "content_length": 201253,
+    "word_count": 199,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+    "meta_description": "",
+    "headings": {
+      "h1": 0,
+      "h2": 1,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 0,
+    "images_without_alt": 2,
+    "internal_links": 103,
+    "external_links": 8,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [],
+    "total_followers": 0,
+    "engagement_score": 0,
+    "social_links": []
+  },
+  "swot": {
+    "strengths": [
+      "Secure HTTPS connection",
+      "Uses 1 modern technologies"
+    ],
+    "weaknesses": [
+      "Limited keyword optimization",
+      "No meta description for SEO",
+      "No social media presence"
+    ],
+    "opportunities": [
+      "Untapped social media presence",
+      "Build more backlinks",
+      "Implement keyword strategy",
+      "Add proper H1 heading for SEO"
+    ],
+    "threats": [
+      "Losing social media visibility"
+    ]
+  },
+  "overall_score": 30,
+  "recommendations": [
+    {
+      "category": "Website",
+      "priority": "high",
+      "message": "Implement responsive design for mobile users"
+    },
+    {
+      "category": "Website",
+      "priority": "medium",
+      "message": "Add social media links to your website"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta description for better search visibility"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    },
+    {
+      "category": "Social",
+      "priority": "medium",
+      "message": "Expand social media presence to more platforms"
+    }
+  ],
+  "technologies": [
+    "PrestaShop"
+  ],
+  "has_ssl": true,
+  "social_platforms": [],
+  "social_engagement": 0
+}

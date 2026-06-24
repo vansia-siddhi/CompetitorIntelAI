@@ -1,0 +1,98 @@
+{
+  "url": "https://codesdot.com/",
+  "name": "Codesdot Solution",
+  "timestamp": "2026-06-24T10:19:18.105903",
+  "website": {
+    "title": "Codesdot \u2013 CodesDots is Trusted IT SOLUTION.",
+    "description": "",
+    "keywords": [],
+    "content_type": "",
+    "mobile_friendly": true,
+    "loading_speed": "unknown",
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/p/CodesDot-Solutions-Pvt-Ltd-100081478868204/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "linkedin.com/company/codesdot-solution-llp"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/codesdot_solutions/"
+      }
+    ],
+    "technologies": [],
+    "pages": []
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Codesdot \u2013 CodesDots is Trusted IT SOLUTION.",
+    "meta_description": "",
+    "headings": {
+      "h1": 3,
+      "h2": 39,
+      "h3": 0,
+      "h4": 0,
+      "h5": 12,
+      "h6": 2
+    },
+    "images_with_alt": 12,
+    "images_without_alt": 131,
+    "internal_links": 53,
+    "external_links": 15,
+    "broken_links": 0,
+    "keywords_density": {}
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "linkedin",
+      "instagram"
+    ],
+    "total_followers": 300,
+    "engagement_score": 60,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/p/CodesDot-Solutions-Pvt-Ltd-100081478868204/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "linkedin.com/company/codesdot-solution-llp"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/codesdot_solutions/"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Good image optimization",
+      "Active on 3 social platforms"
+    ],
+    "weaknesses": [
+      "131 images missing alt text"
+    ],
+    "opportunities": [],
+    "threats": [
+      "Accessibility issues"
+    ]
+  },
+  "overall_score": 80,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta description for better search visibility"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add alt text to 131 images"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "url": "https://www.e2msolutions.com/",
+  "name": "E2m",
+  "timestamp": "2026-06-24T11:18:14.143545",
+  "website": {
+    "url": "https://www.e2msolutions.com/",
+    "title": "E2M - #1 Trusted White Label Partner for Digital Agencies",
+    "description": "E2M is a leading white label partner for digital agencies. Our white label services include Websites Design, Web Development, eCommerce Solutions, Digital Marketing, AI SEO, PPC. Websites Maintenance & Support, SEO, and Content Writing.",
+    "keywords": [],
+    "headings": {
+      "h1": 1,
+      "h2": 9,
+      "h3": 19,
+      "h4": 1,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 38,
+      "with_alt": 38,
+      "without_alt": 0
+    },
+    "links": {
+      "internal": 105,
+      "external": 6,
+      "broken": 0
+    },
+    "social_links": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@E2M_"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/e2msolutions/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/e2m-solutions"
+      }
+    ],
+    "technologies": [
+      "Elementor",
+      "Nginx",
+      "PHP",
+      "WooCommerce",
+      "WordPress",
+      "Yoast SEO",
+      "jQuery"
+    ],
+    "mobile_friendly": true,
+    "loading_time": "medium",
+    "content_length": 133070,
+    "word_count": 1322,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "E2M - #1 Trusted White Label Partner for Digital Agencies",
+    "meta_description": "E2M is a leading white label partner for digital agencies. Our white label services include Websites Design, Web Development, eCommerce Solutions, Digital Marketing, AI SEO, PPC. Websites Maintenance & Support, SEO, and Content Writing.",
+    "headings": {
+      "h1": 1,
+      "h2": 9,
+      "h3": 19,
+      "h4": 1,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 38,
+    "images_without_alt": 0,
+    "internal_links": 105,
+    "external_links": 6,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [
+      "twitter",
+      "linkedin",
+      "youtube",
+      "instagram",
+      "facebook"
+    ],
+    "total_followers": 500,
+    "engagement_score": 90,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/E2MSolutions"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://twitter.com/E2MSolutions"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/e2m-solutions/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/e2msolutions/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@E2M_"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Secure HTTPS connection",
+      "Active on 3 social platforms",
+      "Uses 7 modern technologies",
+      "Good image optimization"
+    ],
+    "weaknesses": [
+      "Limited keyword optimization"
+    ],
+    "opportunities": [
+      "Build more backlinks",
+      "Implement keyword strategy"
+    ],
+    "threats": []
+  },
+  "overall_score": 100,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    }
+  ],
+  "technologies": [
+    "Elementor",
+    "Nginx",
+    "PHP",
+    "WooCommerce",
+    "WordPress",
+    "Yoast SEO",
+    "jQuery"
+  ],
+  "has_ssl": true,
+  "social_platforms": [
+    "twitter",
+    "linkedin",
+    "youtube",
+    "instagram",
+    "facebook"
+  ],
+  "social_engagement": 90
+}

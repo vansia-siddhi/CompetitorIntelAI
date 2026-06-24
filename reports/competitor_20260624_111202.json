@@ -1,0 +1,153 @@
+{
+  "url": "https://codesdot.com/",
+  "name": "Codesdot",
+  "timestamp": "2026-06-24T11:12:01.612122",
+  "website": {
+    "url": "https://codesdot.com/",
+    "title": "Codesdot \u2013 CodesDots is Trusted IT SOLUTION.",
+    "description": "",
+    "keywords": [],
+    "headings": {
+      "h1": 3,
+      "h2": 39,
+      "h3": 0,
+      "h4": 0,
+      "h5": 12,
+      "h6": 2
+    },
+    "images": {
+      "total": 143,
+      "with_alt": 12,
+      "without_alt": 131
+    },
+    "links": {
+      "internal": 53,
+      "external": 15,
+      "broken": 0
+    },
+    "social_links": [
+      {
+        "platform": "twitter",
+        "url": "https://realestate-x.com/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://in.linkedin.com/company/codesdot-solution-llp"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/codesdot_solutions/"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/p/CodesDot-Solutions-Pvt-Ltd-100081478868204/"
+      }
+    ],
+    "technologies": [
+      "Elementor",
+      "PHP",
+      "WooCommerce",
+      "WordPress",
+      "jQuery"
+    ],
+    "mobile_friendly": true,
+    "loading_time": "slow",
+    "content_length": 528623,
+    "word_count": 1663,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Codesdot \u2013 CodesDots is Trusted IT SOLUTION.",
+    "meta_description": "",
+    "headings": {
+      "h1": 3,
+      "h2": 39,
+      "h3": 0,
+      "h4": 0,
+      "h5": 12,
+      "h6": 2
+    },
+    "images_with_alt": 12,
+    "images_without_alt": 131,
+    "internal_links": 53,
+    "external_links": 15,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "instagram",
+      "linkedin"
+    ],
+    "total_followers": 300,
+    "engagement_score": 70,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/p/CodesDot-Solutions-Pvt-Ltd-100081478868204/"
+      },
+      {
+        "platform": "linkedin",
+        "url": "linkedin.com/company/codesdot-solution-llp"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/codesdot_solutions/"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Secure HTTPS connection",
+      "Active on 4 social platforms",
+      "Uses 5 modern technologies",
+      "Good image optimization"
+    ],
+    "weaknesses": [
+      "131 images missing alt text",
+      "Limited keyword optimization",
+      "No meta description for SEO"
+    ],
+    "opportunities": [
+      "Implement keyword strategy"
+    ],
+    "threats": [
+      "Accessibility issues"
+    ]
+  },
+  "overall_score": 85,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta description for better search visibility"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add alt text to 131 images"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    }
+  ],
+  "technologies": [
+    "Elementor",
+    "PHP",
+    "WooCommerce",
+    "WordPress",
+    "jQuery"
+  ],
+  "has_ssl": true,
+  "social_platforms": [
+    "facebook",
+    "instagram",
+    "linkedin"
+  ],
+  "social_engagement": 70
+}

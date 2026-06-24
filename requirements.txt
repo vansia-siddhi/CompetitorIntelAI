@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==5.1.0
+python-dotenv==1.0.0
+reportlab==4.0.4
+numpy==1.24.3
+pandas==2.0.3
+textblob==0.17.1
+googlesearch-python==1.2.3
+tldextract==3.4.4

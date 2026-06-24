@@ -1,0 +1,103 @@
+{
+  "url": "https://www.e2msolutions.com/",
+  "name": "E2M Solution",
+  "timestamp": "2026-06-24T10:21:39.934123",
+  "website": {
+    "title": "E2M - #1 Trusted White Label Partner for Digital Agencies",
+    "description": "E2M is a leading white label partner for digital agencies. Our white label services include Websites Design, Web Development, eCommerce Solutions, Digital Marketing, AI SEO, PPC. Websites Maintenance & Support, SEO, and Content Writing.",
+    "keywords": [],
+    "content_type": "",
+    "mobile_friendly": true,
+    "loading_speed": "unknown",
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/E2MSolutions"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://twitter.com/E2MSolutions"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/e2m-solutions/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/e2msolutions/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@E2M_"
+      }
+    ],
+    "technologies": [],
+    "pages": []
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "E2M - #1 Trusted White Label Partner for Digital Agencies",
+    "meta_description": "E2M is a leading white label partner for digital agencies. Our white label services include Websites Design, Web Development, eCommerce Solutions, Digital Marketing, AI SEO, PPC. Websites Maintenance & Support, SEO, and Content Writing.",
+    "headings": {
+      "h1": 1,
+      "h2": 9,
+      "h3": 19,
+      "h4": 1,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 38,
+    "images_without_alt": 0,
+    "internal_links": 105,
+    "external_links": 6,
+    "broken_links": 0,
+    "keywords_density": {}
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "twitter",
+      "linkedin",
+      "instagram",
+      "youtube"
+    ],
+    "total_followers": 500,
+    "engagement_score": 100,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/E2MSolutions"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://twitter.com/E2MSolutions"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/e2m-solutions/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/e2msolutions/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@E2M_"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Good image optimization",
+      "Active on 5 social platforms"
+    ],
+    "weaknesses": [],
+    "opportunities": [
+      "Build more backlinks"
+    ],
+    "threats": []
+  },
+  "overall_score": 90,
+  "recommendations": []
+}

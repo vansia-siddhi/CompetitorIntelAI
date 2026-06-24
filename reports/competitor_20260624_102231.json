@@ -1,0 +1,101 @@
+{
+  "url": "https://www.moontechnolabs.com/",
+  "name": "Moon Technolabs",
+  "timestamp": "2026-06-24T10:22:31.011834",
+  "website": {
+    "title": "AI-powered Software Development Solutions | Moon Technolabs",
+    "description": "Moon Technolabs offers AI-led digital solutions & software development services. Get enterprise AI consulting and solutions for unparalleled business growth.",
+    "keywords": [],
+    "content_type": "",
+    "mobile_friendly": true,
+    "loading_speed": "unknown",
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/moontechnolabs/"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/moontechnolabs"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/moon-technolabs-pvt-ltd"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/moontechnolabs/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@moontechnolabs"
+      }
+    ],
+    "technologies": [],
+    "pages": []
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "AI-powered Software Development Solutions | Moon Technolabs",
+    "meta_description": "Moon Technolabs offers AI-led digital solutions & software development services. Get enterprise AI consulting and solutions for unparalleled business growth.",
+    "headings": {
+      "h1": 1,
+      "h2": 3,
+      "h3": 9,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 231,
+    "images_without_alt": 2,
+    "internal_links": 226,
+    "external_links": 15,
+    "broken_links": 0,
+    "keywords_density": {}
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "twitter",
+      "linkedin",
+      "instagram",
+      "youtube"
+    ],
+    "total_followers": 500,
+    "engagement_score": 100,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/moontechnolabs/"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/moontechnolabs"
+      },
+      {
+        "platform": "linkedin",
+        "url": "https://www.linkedin.com/company/moon-technolabs-pvt-ltd"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/moontechnolabs/"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@moontechnolabs"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Good image optimization",
+      "Active on 5 social platforms"
+    ],
+    "weaknesses": [],
+    "opportunities": [],
+    "threats": []
+  },
+  "overall_score": 90,
+  "recommendations": []
+}

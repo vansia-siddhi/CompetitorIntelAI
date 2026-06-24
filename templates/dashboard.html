@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CompetitorIntel AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-chart-line"></i><span>CompetitorIntel AI</span></div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard" class="active"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/competitor"><i class="fas fa-search"></i> Analyze</a>
+            <a href="/compare"><i class="fas fa-balance-scale"></i> Compare</a>
+        </div>
+    </div>
+</nav>
+
+<section class="dashboard">
+    <div class="container">
+        <h1>Dashboard</h1>
+
+        <div class="stats-grid" id="statsGrid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-building"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="totalCompetitors">0</span>
+                    <span class="stat-label">Competitors</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(39, 174, 96, 0.15);"><i class="fas fa-check-circle" style="color: #27ae60;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="avgScore">0%</span>
+                    <span class="stat-label">Average Score</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(52, 152, 219, 0.15);"><i class="fas fa-file-alt" style="color: #3498db;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="totalReports">0</span>
+                    <span class="stat-label">Reports</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: rgba(243, 156, 18, 0.15);"><i class="fas fa-bolt" style="color: #f39c12;"></i></div>
+                <div class="stat-info">
+                    <span class="stat-number" id="topCompetitor">-</span>
+                    <span class="stat-label">Top Performer</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="reports-section">
+            <h2>Recent Reports</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Competitor</th>
+                        <th>Score</th>
+                        <th>Strengths</th>
+                        <th>Weaknesses</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="reportsBody">
+                    <tr>
+                        <td colspan="6" style="text-align: center; color: var(--text-muted); padding: 40px;">
+                            <i class="fas fa-inbox" style="font-size: 2rem; display: block; margin-bottom: 10px;"></i>
+                            No reports yet. <a href="/competitor" style="color: #3498db;">Analyze a competitor</a>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 CompetitorIntel AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    async function loadDashboard() {
+        try {
+            const response = await fetch('/api/reports');
+            const data = await response.json();
+
+            if (data.reports && data.reports.length > 0) {
+                const reports = data.reports;
+
+                document.getElementById('totalCompetitors').textContent = reports.length;
+
+                let totalScore = 0;
+                let topPerformer = reports[0]?.name || '-';
+
+                const tbody = document.getElementById('reportsBody');
+                tbody.innerHTML = '';
+
+                reports.forEach((report, index) => {
+                    totalScore += report.score || 0;
+
+                    if (index === 0 || (report.score || 0) > totalScore / (index + 1)) {
+                        topPerformer = report.name || report.url;
+                    }
+
+                    const status = (report.score || 0) >= 80 ? '✅' : (report.score || 0) >= 60 ? '⚠️' : '❌';
+                    const color = (report.score || 0) >= 80 ? '#27ae60' : (report.score || 0) >= 60 ? '#f39c12' : '#e74c3c';
+
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                            <td><strong>${report.name || 'Unknown'}</strong></td>
+                            <td><span style="color: ${color}; font-weight: 700;">${report.score || 0}%</span></td>
+                            <td>${report.strengths || 0}</td>
+                            <td>${report.weaknesses || 0}</td>
+                            <td>${new Date(report.timestamp).toLocaleDateString()}</td>
+                            <td>
+                                <a href="/report/${report.id}" class="btn-small">View</a>
+                                <a href="/api/export-pdf/${report.id}" class="btn-small" style="background: #e74c3c;">PDF</a>
+                            </td>
+                        `;
+                    tbody.appendChild(row);
+                });
+
+                document.getElementById('avgScore').textContent = Math.round(totalScore / reports.length) + '%';
+                document.getElementById('totalReports').textContent = reports.length;
+                document.getElementById('topCompetitor').textContent = topPerformer;
+            }
+        } catch (error) {
+            console.error('Error loading dashboard:', error);
+        }
+    }
+
+    loadDashboard();
+</script>
+</body>
+</html>

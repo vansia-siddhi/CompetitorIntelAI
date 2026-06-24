@@ -1,0 +1,122 @@
+{
+  "url": "https://google.com",
+  "name": "Google",
+  "timestamp": "2026-06-24T10:36:44.708527",
+  "website": {
+    "url": "https://google.com",
+    "title": "Google",
+    "description": "",
+    "keywords": [],
+    "headings": {
+      "h1": 1,
+      "h2": 0,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 12,
+      "with_alt": 3,
+      "without_alt": 9
+    },
+    "links": {
+      "internal": 25,
+      "external": 2,
+      "broken": 0
+    },
+    "social_links": [],
+    "technologies": [
+      "Magento"
+    ],
+    "mobile_friendly": false,
+    "loading_time": "medium",
+    "content_length": 223521,
+    "word_count": 50,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Google",
+    "meta_description": "",
+    "headings": {
+      "h1": 1,
+      "h2": 0,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 2,
+    "images_without_alt": 9,
+    "internal_links": 25,
+    "external_links": 2,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [],
+    "total_followers": 0,
+    "engagement_score": 0,
+    "social_links": []
+  },
+  "swot": {
+    "strengths": [
+      "Secure HTTPS connection",
+      "Uses 1 modern technologies"
+    ],
+    "weaknesses": [
+      "9 images missing alt text",
+      "Limited keyword optimization",
+      "No meta description for SEO",
+      "No social media presence"
+    ],
+    "opportunities": [
+      "Untapped social media presence",
+      "Build more backlinks",
+      "Implement keyword strategy"
+    ],
+    "threats": [
+      "Losing social media visibility"
+    ]
+  },
+  "overall_score": 30,
+  "recommendations": [
+    {
+      "category": "Website",
+      "priority": "high",
+      "message": "Implement responsive design for mobile users"
+    },
+    {
+      "category": "Website",
+      "priority": "medium",
+      "message": "Add social media links to your website"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta description for better search visibility"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add alt text to 9 images"
+    },
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    },
+    {
+      "category": "Social",
+      "priority": "medium",
+      "message": "Expand social media presence to more platforms"
+    }
+  ],
+  "technologies": [
+    "Magento"
+  ],
+  "has_ssl": true,
+  "social_platforms": [],
+  "social_engagement": 0
+}

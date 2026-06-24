@@ -1,0 +1,150 @@
+{
+  "url": "https://starbucks.com",
+  "name": "Star Bucks",
+  "timestamp": "2026-06-24T10:40:17.574013",
+  "website": {
+    "url": "https://starbucks.com",
+    "title": "Starbucks Coffee Company",
+    "description": "Explore our menu of handcrafted drinks, order ahead, sign up for Starbucks\u00ae Rewards, manage your gift card and more.",
+    "keywords": [],
+    "headings": {
+      "h1": 1,
+      "h2": 15,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images": {
+      "total": 5,
+      "with_alt": 5,
+      "without_alt": 0
+    },
+    "links": {
+      "internal": 81,
+      "external": 11,
+      "broken": 1
+    },
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://facebook.com/starbucks"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/starbucks/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com/starbucks"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/starbucks"
+      },
+      {
+        "platform": "pinterest",
+        "url": "https://www.pinterest.com/starbucks/"
+      }
+    ],
+    "technologies": [
+      "Google Tag Manager",
+      "Magento",
+      "Next.js"
+    ],
+    "mobile_friendly": true,
+    "loading_time": "fast",
+    "content_length": 78585,
+    "word_count": 371,
+    "has_ssl": true,
+    "ssl_valid": true
+  },
+  "seo": {
+    "has_ssl": true,
+    "meta_title": "Starbucks Coffee Company",
+    "meta_description": "Explore our menu of handcrafted drinks, order ahead, sign up for Starbucks\u00ae Rewards, manage your gift card and more.",
+    "headings": {
+      "h1": 1,
+      "h2": 15,
+      "h3": 0,
+      "h4": 0,
+      "h5": 0,
+      "h6": 0
+    },
+    "images_with_alt": 5,
+    "images_without_alt": 0,
+    "internal_links": 81,
+    "external_links": 11,
+    "broken_links": 0
+  },
+  "social": {
+    "platforms": [
+      "facebook",
+      "twitter",
+      "instagram",
+      "youtube",
+      "pinterest"
+    ],
+    "total_followers": 500,
+    "engagement_score": 90,
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://facebook.com/starbucks"
+      },
+      {
+        "platform": "twitter",
+        "url": "https://x.com/starbucks/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://instagram.com/starbucks"
+      },
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/starbucks"
+      },
+      {
+        "platform": "pinterest",
+        "url": "https://www.pinterest.com/starbucks/"
+      }
+    ]
+  },
+  "swot": {
+    "strengths": [
+      "Mobile-friendly website",
+      "Secure HTTPS connection",
+      "Active on 5 social platforms",
+      "Uses 3 modern technologies"
+    ],
+    "weaknesses": [
+      "Limited keyword optimization"
+    ],
+    "opportunities": [
+      "Implement keyword strategy"
+    ],
+    "threats": []
+  },
+  "overall_score": 95,
+  "recommendations": [
+    {
+      "category": "SEO",
+      "priority": "medium",
+      "message": "Add meta keywords for better targeting"
+    }
+  ],
+  "technologies": [
+    "Google Tag Manager",
+    "Magento",
+    "Next.js"
+  ],
+  "has_ssl": true,
+  "social_platforms": [
+    "facebook",
+    "twitter",
+    "instagram",
+    "youtube",
+    "pinterest"
+  ],
+  "social_engagement": 90
+}

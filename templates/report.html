@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report - CompetitorIntel AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo"><i class="fas fa-chart-line"></i><span>CompetitorIntel AI</span></div>
+        <div class="nav-links">
+            <a href="/"><i class="fas fa-home"></i> Home</a>
+            <a href="/dashboard"><i class="fas fa-chart-bar"></i> Dashboard</a>
+            <a href="/competitor"><i class="fas fa-search"></i> Analyze</a>
+            <a href="/compare"><i class="fas fa-balance-scale"></i> Compare</a>
+        </div>
+    </div>
+</nav>
+
+<section class="report-page">
+    <div class="container">
+        <div id="reportContent">
+            <div class="loading" style="text-align: center; padding: 60px;">
+                <i class="fas fa-spinner fa-spin" style="font-size: 3rem; color: #3498db;"></i>
+                <p style="color: var(--text-muted); margin-top: 20px;">Loading report...</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 CompetitorIntel AI. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    const reportId = window.location.pathname.split('/').pop();
+
+    async function loadReport() {
+        try {
+            const response = await fetch(`/api/report/${reportId}`);
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById('reportContent').innerHTML = `
+                        <div class="error" style="text-align: center; padding: 40px;">
+                            <i class="fas fa-exclamation-circle" style="font-size: 3rem; color: #e74c3c;"></i>
+                            <h3>Report Not Found</h3>
+                            <p>${data.error}</p>
+                            <a href="/dashboard" class="btn-primary" style="margin-top: 20px;">Go to Dashboard</a>
+                        </div>
+                    `;
+                return;
+            }
+
+            displayReport(data);
+        } catch (error) {
+            document.getElementById('reportContent').innerHTML = `
+                    <div class="error" style="text-align: center; padding: 40px;">
+                        <i class="fas fa-exclamation-circle" style="font-size: 3rem; color: #e74c3c;"></i>
+                        <h3>Error Loading Report</h3>
+                        <p>${error.message}</p>
+                        <a href="/dashboard" class="btn-primary" style="margin-top: 20px;">Go to Dashboard</a>
+                    </div>
+                `;
+        }
+    }
+
+    function displayReport(data) {
+        const score = data.overall_score || 0;
+        const color = score >= 80 ? '#27ae60' : score >= 60 ? '#f39c12' : '#e74c3c';
+        const swot = data.swot || {};
+
+        let html = `
+                <div class="report-header">
+                    <h1>Competitor Report: ${data.name}</h1>
+                    <div class="report-meta">
+                        <span><strong>URL:</strong> <a href="${data.url}" target="_blank">${data.url}</a></span>
+                        <span><strong>Date:</strong> ${new Date(data.timestamp).toLocaleString()}</span>
+                    </div>
+                </div>
+
+                <div class="report-score">
+                    <div class="score-card" style="border-color: ${color};">
+                        <div class="score-number" style="color: ${color};">${score}%</div>
+                        <div class="score-label">Overall Score</div>
+                    </div>
+                </div>
+
+                <div class="report-section">
+                    <h2>SWOT Analysis</h2>
+                    <div class="swot-grid">
+                        <div class="swot-item strengths">
+                            <h4>💪 Strengths</h4>
+                            <ul>${swot.strengths?.map(s => `<li>${s}</li>`).join('') || '<li>None identified</li>'}</ul>
+                        </div>
+                        <div class="swot-item weaknesses">
+                            <h4>⚠️ Weaknesses</h4>
+                            <ul>${swot.weaknesses?.map(w => `<li>${w}</li>`).join('') || '<li>None identified</li>'}</ul>
+                        </div>
+                        <div class="swot-item opportunities">
+                            <h4>🚀 Opportunities</h4>
+                            <ul>${swot.opportunities?.map(o => `<li>${o}</li>`).join('') || '<li>None identified</li>'}</ul>
+                        </div>
+                        <div class="swot-item threats">
+                            <h4>🔥 Threats</h4>
+                            <ul>${swot.threats?.map(t => `<li>${t}</li>`).join('') || '<li>None identified</li>'}</ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-section">
+                    <h2>Recommendations</h2>
+                    <ul class="recommendations-list">
+                        ${data.recommendations?.map(rec => `
+                            <li>
+                                <span class="rec-priority ${rec.priority || 'low'}">${rec.priority === 'high' ? '🔴' : rec.priority === 'medium' ? '🟡' : '🟢'}</span>
+                                <strong>[${rec.category}]</strong> ${rec.message}
+                            </li>
+                        `).join('') || '<li>No recommendations</li>'}
+                    </ul>
+                </div>
+
+                <div class="report-actions">
+                    <a href="/dashboard" class="btn-secondary"><i class="fas fa-arrow-left"></i> Dashboard</a>
+                    <a href="/api/export-pdf/${reportId}" class="btn-primary"><i class="fas fa-file-pdf"></i> Download PDF</a>
+                    <a href="/competitor" class="btn-secondary"><i class="fas fa-search"></i> New Analysis</a>
+                </div>
+            `;
+
+        document.getElementById('reportContent').innerHTML = html;
+    }
+
+    loadReport();
+</script>
+</body>
+</html>
